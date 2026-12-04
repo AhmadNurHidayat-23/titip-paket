@@ -55,7 +55,7 @@ npm run build
 npm run test:e2e
 ```
 
-PHPUnit memakai SQLite dalam memori. Playwright memakai Microsoft Edge terpasang, port 8052, akun sementara berkata sandi acak, serta `database/.browser-test.sqlite` yang dibuat ulang khusus pengujian. Database aplikasi tidak disentuh. Foto contoh di `tests/fixtures` adalah ilustrasi bertanda paket uji, bukan data penerima nyata. Screenshot/trace hanya tersimpan di `test-results/` yang diabaikan Git.
+PHPUnit memakai SQLite dalam memori. Playwright memakai Microsoft Edge terpasang, port 8052, akun sementara dengan kata sandi acak, serta `database/.browser-test.sqlite` yang dibuat ulang khusus pengujian. Database aplikasi tidak disentuh. Foto contoh di `tests/fixtures` adalah ilustrasi bertanda paket uji, bukan data penerima nyata. Screenshot/trace hanya tersimpan di `test-results/` yang diabaikan Git.
 
 Tes mencakup keunikan dan hash kode, kode salah/paket berbeda/pemakaian ulang, identitas wajib diperiksa, resi ganda, foto privat, pencarian, CSV, dan alur penerimaan hingga pengambilan. Viewport desktop/tablet/ponsel diuji; belum merupakan pengujian perangkat fisik.
 
